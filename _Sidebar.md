@@ -1,6 +1,6 @@
 ## Home
 * [What is GTX.Zip Professional]()
-* [GTZ Ecology Softwares]()
+* [GTZ Ecology Softwares](https://github.com/Genetalks/gtz/wiki#feature)
 
 ## Getting Started
 * [How to Install?]()
