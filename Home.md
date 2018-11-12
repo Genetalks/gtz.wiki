@@ -15,7 +15,7 @@ GTX.Zip Professional is a stand-alone version which supports local compression s
   - [Installation Guide](https://github.com/Genetalks/gtz/wiki/Installation-Guide).  
   
 
-### GTX.Zip Enterprise<span id="enterprise"></span>
+## GTX.Zip Enterprise<span id="enterprise"></span>
 GTX.Zip Enterprise is designed to make full and flexible use of specified local computing capacity and corporate intranet to provide distributed compression and transmission service for companies and data centers.    
   - It can be used by *Large-scale enterprises and data centers that with PB-level sequencing data and require distributed compression by their own computing clusters*, etc.  
   - It takes a professional engineer to install this software on the LAN.   
