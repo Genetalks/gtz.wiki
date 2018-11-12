@@ -1,5 +1,5 @@
 ## Introduce
-* [What is GTX.Zip](https://github.com/Genetalks/gtz/wiki/Wellcome-to-GTX.Zip)  
+* [What is GTX.Zip](https://github.com/Genetalks/gtz/wiki/)  
   * [GTX.Zip Professional](https://github.com/Genetalks/gtz/wiki#gtxzip-professional)
   * [GTX.Zip Enterprise](https://github.com/Genetalks/gtz/wiki#gtxzip-enterprise)
   * [GTX.Zip Cloud](https://github.com/Genetalks/gtz/wiki#gtxzip-cloud)
