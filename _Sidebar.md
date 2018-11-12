@@ -1,11 +1,12 @@
 ## Home
-* [What is GTX.Zip]()  
-  * [GTX.Zip Professional]()
-  * [GTX.Zip Enterprise]()
-  * [GTX.Zip Cloud]()
-* [Feature]()
+* [What is GTX.Zip](https://github.com/Genetalks/gtz/wiki)  
+  * [GTX.Zip Professional](https://github.com/Genetalks/gtz/wiki#professional)
+  * [GTX.Zip Enterprise](https://github.com/Genetalks/gtz/wiki#enterprise)
+  * [GTX.Zip Cloud](https://github.com/Genetalks/gtz/wiki#cloud)
+* [Features](https://github.com/Genetalks/gtz/wiki#features)
 * [GTZ Ecology Softwares](https://github.com/Genetalks/gtz/wiki#feature)
   * [bwa-gtz]()
+* [License](https://github.com/Genetalks/gtz/wiki#license)
 
 ## Getting Started
 * [How to Install?]()
