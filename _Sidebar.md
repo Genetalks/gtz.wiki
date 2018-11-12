@@ -6,18 +6,21 @@
 * [Features](https://github.com/Genetalks/gtz/wiki#features)
 * [GTZ Ecology Softwares](https://github.com/Genetalks/gtz/wiki#feature)
   * [bwa-gtz]()
-* [License](https://github.com/Genetalks/gtz/wiki#license)
 
 ## Getting Started
-* [How to Install?]()
-* [Let's Do It!]()
-* [Usage]()
+* [Installation Guide](https://github.com/Genetalks/gtz/wiki/Installation-Guide)
+* [Quick Start](https://github.com/Genetalks/gtz/wiki/Quick-Start)
+* [Usage](https://github.com/Genetalks/gtz/wiki/Usage)
+  * [Usage of gtz](https://github.com/Genetalks/gtz/wiki/Usage#usage-of-gtz-)
+  * [Usage of gtz_index](https://github.com/Genetalks/gtz/wiki/Usage#usage-of-gtz_index)
+  * [Run Nirvana Plan](https://github.com/Genetalks/gtz/wiki/Usage#nirvana-plan)
+  * [For Example](https://github.com/Genetalks/gtz/wiki/Usage#for-example-)
 
 ## Communication
 * [FAQ](https://github.com/Genetalks/gtz/blob/master/FAQ_chs.md)
 * [Submit an issue](https://github.com/Genetalks/gtz/issues/new)
 
-## Information
+## Other
 * [Species rbin Downloads]()
 * [Change Log]()
 * [License](https://github.com/Genetalks/gtz/blob/master/License.md)
