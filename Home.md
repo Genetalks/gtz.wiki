@@ -8,7 +8,8 @@ GTX.Zip(or GTZ for short) is a professional fastq/bam compressor and also can be
   
 GTX.Zip has released three products: *GTX.Zip Professional、GTX.Zip Enterprise、GTX.Zip Cloud*.   
 
-### GTX.Zip Professional<span id="professional"></span>  
+
+## GTX.Zip Professional<span id="professional"></span>  
 GTX.Zip Professional is a stand-alone version which supports local compression service. GTX.Zip Professional runs by command lines for compression and decompression of local genomic data.  
   - It can be used by *Companies, Institutions and individual users* that with large local sequencing data, etc.  
   - [Installation Guide](https://github.com/Genetalks/gtz/wiki/Installation-Guide).  
