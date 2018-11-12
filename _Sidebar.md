@@ -1,18 +1,17 @@
-## Getting Started
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-* [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+## Home
+* [What is GTX.Zip Professional]()
+* [GTZ Ecology Softwares]()
 
-## Migration Guide
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+## Getting Started
+* [How to Install?]()
+* [Let's Do It!]()
+* [Usage]()
 
 ## Communication
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [FAQ](https://github.com/Genetalks/gtz/blob/master/FAQ_chs.md)
+* [Submit an issue](https://github.com/Genetalks/gtz/issues/new)
 
 ## Information
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [Species rbin Downloads]()
+* [Change Log]()
+* [License](https://github.com/Genetalks/gtz/blob/master/License.md)
