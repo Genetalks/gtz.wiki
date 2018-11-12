@@ -23,6 +23,6 @@
 * [Submit an issue](https://github.com/Genetalks/gtz/issues/new)
 
 ## Other
-* [Species rbin Downloads](https://github.com/Genetalks/gtz/wiki/Rbin-files-Download)
+* [Download Rbin Files](https://github.com/Genetalks/gtz/wiki/Rbin-files-Download)
 * [Change Log](https://github.com/Genetalks/gtz/wiki/Change-Log)
 * [License](https://github.com/Genetalks/gtz/blob/master/License.md)
