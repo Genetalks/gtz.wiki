@@ -4,8 +4,8 @@
   * [GTX.Zip Enterprise](https://github.com/Genetalks/gtz/wiki#gtxzip-enterprise)
   * [GTX.Zip Cloud](https://github.com/Genetalks/gtz/wiki#gtxzip-cloud)
 * [Features](https://github.com/Genetalks/gtz/wiki#features)
-* [GTZ Ecology Softwares](https://github.com/Genetalks/gtz/wiki#feature)
-  * [bwa-gtz]()
+* [GTZ Ecology Softwares](https://github.com/Genetalks/gtz/wiki/GTZ-Ecology-Softwares)
+  * [bwa-gtz](https://github.com/Genetalks/gtz/wiki/GTZ-Ecology-Softwares#1bwa-for-gtz-)
 
 ## Getting Started
 * [Installation Guide](https://github.com/Genetalks/gtz/wiki/Installation-Guide)
@@ -21,6 +21,6 @@
 * [Submit an issue](https://github.com/Genetalks/gtz/issues/new)
 
 ## Other
-* [Species rbin Downloads]()
-* [Change Log]()
+* [Species rbin Downloads](https://github.com/Genetalks/gtz/wiki/Rbin-files-Download)
+* [Change Log](https://github.com/Genetalks/gtz/wiki/Change-Log)
 * [License](https://github.com/Genetalks/gtz/blob/master/License.md)
