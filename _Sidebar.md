@@ -1,8 +1,8 @@
 ## Home
 * [What is GTX.Zip](https://github.com/Genetalks/gtz/wiki)  
-  * [GTX.Zip Professional](https://github.com/Genetalks/gtz/wiki#professional)
-  * [GTX.Zip Enterprise](https://github.com/Genetalks/gtz/wiki#enterprise)
-  * [GTX.Zip Cloud](https://github.com/Genetalks/gtz/wiki#cloud)
+  * [GTX.Zip Professional](https://github.com/Genetalks/gtz/wiki#gtxzip-professional)
+  * [GTX.Zip Enterprise](https://github.com/Genetalks/gtz/wiki#gtxzip-enterprise)
+  * [GTX.Zip Cloud](https://github.com/Genetalks/gtz/wiki#gtxzip-cloud)
 * [Features](https://github.com/Genetalks/gtz/wiki#features)
 * [GTZ Ecology Softwares](https://github.com/Genetalks/gtz/wiki#feature)
   * [bwa-gtz]()
