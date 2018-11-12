@@ -15,13 +15,13 @@ GTX.Zip Professional is a stand-alone version which supports local compression s
   - [Installation Guide](https://github.com/Genetalks/gtz/wiki/Installation-Guide).  
   
 
-### GTX.Zip Enterprise<span id="enterprise"></span>  
+## GTX.Zip Enterprise<span id="enterprise"></span>  
 GTX.Zip Enterprise is designed to make full and flexible use of specified local computing capacity and corporate intranet to provide distributed compression and transmission service for companies and data centers.    
   - It can be used by *Large-scale enterprises and data centers that with PB-level sequencing data and require distributed compression by their own computing clusters*, etc.  
   - It takes a professional engineer to install this software on the LAN.   
 If you are interested in it, please [contract us](#contract-us).  
 
-### GTX.Zip Cloud<span id="cloud"></span>  
+## GTX.Zip Cloud<span id="cloud"></span>  
 GTX.Zip Cloud provides compression and distribution service for users who have tons of sequencing data online already. The compression server will be created in the same region as the storge server so there is no hidden traffic fee. GTX.Zip Cloud supports Alibaba Cloud, AWS, Tencent Cloud, and Huawei Cloud, etc. 
   - It can be used by *Companies that with large amounts of sequencing data distribution and storage in the cloud*.
   - You can get it by visiting http://gtz.io .  
