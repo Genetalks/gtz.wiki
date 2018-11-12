@@ -1,7 +1,8 @@
 ## Home
 * [What is GTX.Zip]()  
   * [GTX.Zip Professional]()
-  * [Get More GTX.Zip products]()
+  * [GTX.Zip Enterprise]()
+  * [GTX.Zip Cloud]()
 * [Feature]()
 * [GTZ Ecology Softwares](https://github.com/Genetalks/gtz/wiki#feature)
   * [bwa-gtz]()
