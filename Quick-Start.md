@@ -1,4 +1,4 @@
-## Quick Start <span id="quick-start"></span>	
+
 GTX.Zip Professional needs to be installed on the current machine. If not, please see [Installation Guide](#https://github.com/Genetalks/gtz/wiki/Installation-Guide) .
 
 ### Make bin file to enable high rate compression
