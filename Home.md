@@ -9,7 +9,7 @@ GTX.Zip(or GTZ for short) is a professional fastq/bam compressor and also can be
 GTX.Zip has released three products: *GTX.Zip Professional、GTX.Zip Enterprise、GTX.Zip Cloud*.   
 
 
-### GTX.Zip Professional<span id="professional"></span>  
+## GTX.Zip Professional<span id="professional"></span>  
 GTX.Zip Professional is a stand-alone version which supports local compression service. GTX.Zip Professional runs by command lines for compression and decompression of local genomic data.  
   - It can be used by *Companies, Institutions and individual users* that with large local sequencing data, etc.  
   - [Installation Guide](https://github.com/Genetalks/gtz/wiki/Installation-Guide).  
@@ -21,7 +21,7 @@ GTX.Zip Enterprise is designed to make full and flexible use of specified local 
   - It takes a professional engineer to install this software on the LAN.   
 If you are interested in it, please [contract us](#contract-us).  
 
-### GTX.Zip Cloud<span id="cloud"></span>
+## GTX.Zip Cloud<span id="cloud"></span>
 GTX.Zip Cloud provides compression and distribution service for users who have tons of sequencing data online already. The compression server will be created in the same region as the storge server so there is no hidden traffic fee. GTX.Zip Cloud supports Alibaba Cloud, AWS, Tencent Cloud, and Huawei Cloud, etc. 
   - It can be used by *Companies that with large amounts of sequencing data distribution and storage in the cloud*.
   - You can get it by visiting http://gtz.io .  
