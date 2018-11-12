@@ -2,29 +2,28 @@
 
 ### If the species you need is not in our [species list](#rbin-download), please [contact us](#contact-us) !  
 
-## What is GTX.Zip？<span id="intro"></span>
+## What is GTX.Zip?<span id="intro"></span>
 
 GTX.Zip(or GTZ for short) is a professional fastq/bam compressor and also can be used as a universal data compression software, developed by GTXLab of Genetalks Inc. GTX.Zip can rapidly compress any DNA sequencing files and directories with very high compression rate, and generate a single compressed data files, thus facilitating the data storage, distribution and transmission. Different from other compression tools, GTX.Zip system focuses on **high compression rate, high speed, and convenient data extraction**.  
   
 GTX.Zip has released three products: *GTX.Zip Professional、GTX.Zip Enterprise、GTX.Zip Cloud*.   
-
-
-## GTX.Zip Professional<span id="professional"></span>
+  
+### GTX.Zip Professional<span id="professional"></span>
 GTX.Zip Professional is a stand-alone version which supports local compression service. GTX.Zip Professional runs by command lines for compression and decompression of local genomic data.  
   - It can be used by *Companies, Institutions and individual users* that with large local sequencing data, etc.  
   - [Installation Guide](https://github.com/Genetalks/gtz/wiki/Installation-Guide).  
   
-
-## GTX.Zip Enterprise<span id="enterprise"></span>
+### GTX.Zip Enterprise<span id="enterprise"></span>
 GTX.Zip Enterprise is designed to make full and flexible use of specified local computing capacity and corporate intranet to provide distributed compression and transmission service for companies and data centers.    
   - It can be used by *Large-scale enterprises and data centers that with PB-level sequencing data and require distributed compression by their own computing clusters*, etc.  
   - It takes a professional engineer to install this software on the LAN.   
 If you are interested in it, please [contract us](#contract-us).  
-
-## What is GTX.Zip？<span id="cloud"></span>
+  
+### GTX.Zip Cloud<span id="cloud"></span>
 GTX.Zip Cloud provides compression and distribution service for users who have tons of sequencing data online already. The compression server will be created in the same region as the storge server so there is no hidden traffic fee. GTX.Zip Cloud supports Alibaba Cloud, AWS, Tencent Cloud, and Huawei Cloud, etc. 
   - It can be used by *Companies that with large amounts of sequencing data distribution and storage in the cloud*.
   - You can get it by visiting http://gtz.io .  
+
 ## Features<span id="feature"></span>
 
 - **High Compression Ratio**: The system implements Context Model compression technology, with a variety of optimized predicting model, and balancing the system concurrent and memory resources consumption, thus achieving a extreme high compression rate. For FASTQ files, GTX.Zip is capable to compress the original fastq file to 2.53%. The compression rate of GTX.Zip is about 3-6 times of gzip compressor which could save up to 80% storage space and transfer costs.
