@@ -1,4 +1,3 @@
-# Wellcome to GTX.Zip
 
 ## What is GTX.Zip?<span id="intro"></span>
 
