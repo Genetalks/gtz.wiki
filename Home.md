@@ -1,14 +1,6 @@
-# GTX.Zip Professional Version   
+# Wellcome to GTX.Zip
 
 ### If the species you need is not in our [species list](#rbin-download), please [contact us](#contact-us) !  
-### QQ group(s): 934492381 
-
-### WebChat group(s):
-![GTX.Zip WebChat groups](https://i.loli.net/2018/11/05/5bdf942eb8554.jpg "GTX.Zip WebChat groups")
-
-Powered by GTXLab of Genetalks.  
-
-[中文说明](https://github.com/Genetalks/gtz/blob/master/README_chs.md "Markdown").
 
 ## What is GTX.Zip？<span id="intro"></span>
 
