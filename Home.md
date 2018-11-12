@@ -21,7 +21,7 @@ GTX.Zip Enterprise is designed to make full and flexible use of specified local 
   - It takes a professional engineer to install this software on the LAN.   
 If you are interested in it, please [contract us](#contract-us).  
 
-## GTX.Zip Cloud<span id="cloud"></span>  
+## Cloud<span id="Cloud"></span>
 GTX.Zip Cloud provides compression and distribution service for users who have tons of sequencing data online already. The compression server will be created in the same region as the storge server so there is no hidden traffic fee. GTX.Zip Cloud supports Alibaba Cloud, AWS, Tencent Cloud, and Huawei Cloud, etc. 
   - It can be used by *Companies that with large amounts of sequencing data distribution and storage in the cloud*.
   - You can get it by visiting http://gtz.io .  
