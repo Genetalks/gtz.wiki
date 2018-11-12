@@ -6,6 +6,7 @@
 * [Features](https://github.com/Genetalks/gtz/wiki#features)
 * [GTZ Ecology Softwares](https://github.com/Genetalks/gtz/wiki/GTZ-Ecology-Softwares)
   * [bwa-gtz](https://github.com/Genetalks/gtz/wiki/GTZ-Ecology-Softwares#1bwa-for-gtz-)
+*[Contact Us](https://github.com/Genetalks/gtz/wiki/Wellcome-to-GTX.Zip#contact-us)
 
 ## Getting Started
 * [Installation Guide](https://github.com/Genetalks/gtz/wiki/Installation-Guide)
