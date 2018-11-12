@@ -1,1 +1,1 @@
-[**Installation**](https://github.com/Genetalks/gtz#install) - [**FAQ**](https://github.com/Genetalks/gtz/blob/master/FAQ_chs.md) - [**Usage**](http://onevcat.github.io/Kingfisher/)
+[**Installation**](https://github.com/Genetalks/gtz/wiki/Installation-Guide) - [**FAQ**](https://github.com/Genetalks/gtz/blob/master/FAQ_chs.md) - [**Usage**](https://github.com/Genetalks/gtz/wiki/Usage)
