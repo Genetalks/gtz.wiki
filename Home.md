@@ -21,9 +21,8 @@ GTX.Zip(or GTZ for short) is a professional fastq/bam compressor and also can be
 transmission fee. GTX.Zip Cloud supports Alibaba Cloud, AWS, Tencent Cloud, and Huawei Cloud, etc. 
   - It can be used by *Companies that with large amounts of sequencing data distribution and storage in the cloud*.
   - You can get it by visiting http://gtz.io .  
-## Feature<span id="feature"></span>
+## Features<span id="feature"></span>
 
-GTX.Zip compressor system features:
 - **High Compression Ratio**: The system implements Context Model compression technology, with a variety of optimized predicting model, and balancing the system concurrent and memory resources consumption, thus achieving a extreme high compression rate. For FASTQ files, GTX.Zip is capable to compress the original fastq file to 2.53%. The compression rate of GTX.Zip is about 3-6 times of gzip compressor which could save up to 80% storage space and transfer costs.
 
  Data List|Compression rate of GTX.Zip|Compression rate of Fastq.gz
