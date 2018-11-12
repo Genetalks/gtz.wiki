@@ -1,11 +1,12 @@
 ## Introduce
-* [What is GTX.Zip](https://github.com/Genetalks/gtz/wiki/)  
+* [What is GTX.Zip?](https://github.com/Genetalks/gtz/wiki/)  
   * [GTX.Zip Professional](https://github.com/Genetalks/gtz/wiki#gtxzip-professional)
   * [GTX.Zip Enterprise](https://github.com/Genetalks/gtz/wiki#gtxzip-enterprise)
   * [GTX.Zip Cloud](https://github.com/Genetalks/gtz/wiki#gtxzip-cloud)
 * [Features](https://github.com/Genetalks/gtz/wiki#features)
 * [GTZ Ecology Softwares](https://github.com/Genetalks/gtz/wiki/GTZ-Ecology-Softwares)
   * [bwa-gtz](https://github.com/Genetalks/gtz/wiki/GTZ-Ecology-Softwares#1bwa-for-gtz-)
+* [System Environment Requirements](https://github.com/Genetalks/gtz/wiki#system-environment-requirements)
 * [Contact Us](https://github.com/Genetalks/gtz/wiki/Wellcome-to-GTX.Zip#contact-us)
 
 ## Getting Started
