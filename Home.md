@@ -1,7 +1,5 @@
 # Wellcome to GTX.Zip
 
-### If the species you need is not in our [species list](#rbin-download), please [contact us](#contact-us) !  
-
 ## What is GTX.Zip?<span id="intro"></span>
 
 GTX.Zip(or GTZ for short) is a professional fastq/bam compressor and also can be used as a universal data compression software, developed by GTXLab of Genetalks Inc. GTX.Zip can rapidly compress any DNA sequencing files and directories with very high compression rate, and generate a single compressed data files, thus facilitating the data storage, distribution and transmission. Different from other compression tools, GTX.Zip system focuses on **high compression rate, high speed, and convenient data extraction**.  
