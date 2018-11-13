@@ -4,8 +4,8 @@
   * [GTX.Zip Enterprise](https://github.com/Genetalks/gtz/wiki#gtxzip-enterprise)
   * [GTX.Zip Cloud](https://github.com/Genetalks/gtz/wiki#gtxzip-cloud)
 * [Features](https://github.com/Genetalks/gtz/wiki#features)
-* [GTZ Ecology Softwares](https://github.com/Genetalks/gtz/wiki/GTZ-Ecology-Softwares)
-  * [bwa-gtz](https://github.com/Genetalks/gtz/wiki/GTZ-Ecology-Softwares#1bwa-for-gtz-)
+* [Supported Bioinformatic Analysis Softwares](https://github.com/Genetalks/gtz/wiki#supported-bioinformatic-analysis-softwares)
+  * [BWA 0.7 for GTX.Zip](https://github.com/Genetalks/gtz/wiki/Supported-Bioinformatic-Analysis-Softwares#1bwa-for-gtz-)
 * [System Environment Requirements](https://github.com/Genetalks/gtz/wiki#system-environment-requirements)
 * [Contact Us](https://github.com/Genetalks/gtz/wiki/Wellcome-to-GTX.Zip#contact-us)
 
