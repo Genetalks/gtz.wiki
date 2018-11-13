@@ -21,6 +21,12 @@ GTX.Zip Cloud provides compression and distribution service for users who have t
   - It can be used by *Companies that with large amounts of sequencing data distribution and storage in the cloud*.
   - You can get it by visiting http://gtz.io .  
 
+## Supported Bioinformatics Analysis Softwares<span id="supported-softwares"></span>
+  
+[BWA 0.7 for GTX.Zip](#https://github.com/Genetalks/gtz/wiki/Supported-Bioinformatic-Analysis-Softwares#1bwa-for-gtz-) is the most widely used software package for mapping DNA sequences that can input XXX.gtz files. It consists of two softwares : bwa 0.7 and bwa-opt 0.7.   
+bwa-opt 0.7 is the optimized version that is about 30% faster than standard bwa, and its mapping results are completely consistent with those of standard bwa.       
+If you want more software for GTX.Zip , please click [-here-](#https://github.com/Genetalks/gtz/wiki/Supported-Bioinformatic-Analysis-Softwares).  
+
 ## Features<span id="feature"></span>
 
 - **High Compression Ratio**: The system implements Context Model compression technology, with a variety of optimized predicting model, and balancing the system concurrent and memory resources consumption, thus achieving a extreme high compression rate. For FASTQ files, GTX.Zip is capable to compress the original fastq file to 2.53%. The compression rate of GTX.Zip is about 3-6 times of gzip compressor which could save up to 80% storage space and transfer costs.
