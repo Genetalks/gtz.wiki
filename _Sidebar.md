@@ -7,7 +7,7 @@
 * [Supported Bioinformatic Analysis Softwares](https://github.com/Genetalks/gtz/wiki#supported-bioinformatic-analysis-softwares)
   * [BWA 0.7 for GTX.Zip](https://github.com/Genetalks/gtz/wiki/Supported-Bioinformatic-Analysis-Softwares#1bwa-for-gtz-)
 * [System Environment Requirements](https://github.com/Genetalks/gtz/wiki#system-environment-requirements)
-* [Contact Us](https://github.com/Genetalks/gtz/wiki/Wellcome-to-GTX.Zip#contact-us)
+* [Contact Us](https://github.com/Genetalks/gtz/wiki#contact-us)
 
 ## Getting Started
 * [Installation Guide](https://github.com/Genetalks/gtz/wiki/Installation-Guide)
