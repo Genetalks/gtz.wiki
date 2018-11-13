@@ -23,9 +23,9 @@ GTX.Zip Cloud provides compression and distribution service for users who have t
 
 ## Supported Bioinformatic Analysis Softwares<span id="supported-softwares"></span>
   
-[BWA 0.7 for GTX.Zip](#https://github.com/Genetalks/gtz/wiki/Supported-Bioinformatic-Analysis-Softwares#1bwa-for-gtz-) is the most widely used software package for mapping DNA sequences that can input XXX.gtz files. It consists of two softwares : bwa 0.7 and bwa-opt 0.7.   
+[BWA 0.7 for GTX.Zip](https://github.com/Genetalks/gtz/wiki/Supported-Bioinformatic-Analysis-Softwares#1bwa-for-gtz-) is the most widely used software package for mapping DNA sequences that can input XXX.gtz files. It consists of two softwares : bwa 0.7 and bwa-opt 0.7.   
 bwa-opt 0.7 is the optimized version that is about 30% faster than standard bwa, and its mapping results are completely consistent with those of standard bwa.       
-If you want more software for GTX.Zip , please click [-here-](#https://github.com/Genetalks/gtz/wiki/Supported-Bioinformatic-Analysis-Softwares).  
+If you want more software for GTX.Zip , please click [-here-](https://github.com/Genetalks/gtz/wiki/Supported-Bioinformatic-Analysis-Softwares).  
 
 ## Features<span id="feature"></span>
 
