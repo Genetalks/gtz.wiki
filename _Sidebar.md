@@ -20,7 +20,7 @@
 
 ## Communication
 * [FAQ](https://github.com/Genetalks/gtz/blob/master/FAQ_chs.md)
-* [Submit an issue](https://github.com/Genetalks/gtz/issues/new)
+* [Submit An Issue](https://github.com/Genetalks/gtz/issues/new)
 
 ## Other
 * [Download Rbin Files](https://github.com/Genetalks/gtz/wiki/Rbin-files-Download)
