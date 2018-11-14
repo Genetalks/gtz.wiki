@@ -9,14 +9,13 @@
 * [System Environment Requirements](https://github.com/Genetalks/gtz/wiki#system-environment-requirements)
 * [Contact Us](https://github.com/Genetalks/gtz/wiki#contact-us)
 
-## Getting Started
+## GTX.Zip Professional 
 * [Installation Guide](https://github.com/Genetalks/gtz/wiki/Installation-Guide)
 * [Quick Start](https://github.com/Genetalks/gtz/wiki/Quick-Start)
 * [Usage](https://github.com/Genetalks/gtz/wiki/Usage)
   * [Usage of gtz](https://github.com/Genetalks/gtz/wiki/Usage#usage-of-gtz-)
   * [Usage of gtz_index](https://github.com/Genetalks/gtz/wiki/Usage#usage-of-gtz_index)
   * [Run Nirvana Plan](https://github.com/Genetalks/gtz/wiki/Usage#nirvana-plan)
-  * [For Example](https://github.com/Genetalks/gtz/wiki/Usage#for-example-)
 
 ## Communication
 * [FAQ](https://github.com/Genetalks/gtz/blob/master/FAQ_chs.md)
